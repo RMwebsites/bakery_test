@@ -558,6 +558,7 @@ footer{background:var(--ink)}.word{-webkit-text-stroke:1.5px rgba(232,163,23,.45
   if (reduce || !window.gsap || !window.ScrollTrigger) return;
   document.documentElement.classList.add('js');
   gsap.registerPlugin(ScrollTrigger);
+  gsap.ticker.lagSmoothing(0);
   const E = 'power3.out';
 
   // Load sequence
@@ -568,7 +569,10 @@ footer{background:var(--ink)}.word{-webkit-text-stroke:1.5px rgba(232,163,23,.45
     .from('.h-fade', {y:22, opacity:0, duration:.9, stagger:.09}, .45)
     .from('#seal', {scale:.6, opacity:0, rotate:-40, duration:1.2}, .9)
     .from('.caption', {y:12, opacity:0, duration:.7}, 1.2);
+  setTimeout(() => tl.progress(1), 2600);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && tl.progress() < 1) tl.progress(1); });
 
+  addEventListener('load', () => ScrollTrigger.refresh());
   // Gentle parallax on the hero photo
   gsap.to('#heroImg', {yPercent:7, ease:'none', scrollTrigger:{trigger:'.hero', start:'top top', end:'bottom top', scrub:true}});
 
