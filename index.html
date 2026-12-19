@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..900,0..100;1,9..144,300..900,0..100&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --primary:#7a2e1f; --primary-active:#5f2217; --on-primary:#fff;
@@ -23,7 +23,7 @@
   --hairline:#e1dcd3; --band:#19191c;
   --r-sm:8px; --r-md:12px; --r-lg:24px; --r-xl:40px; --r-full:9999px;
   --serif:"Fraunces",Georgia,"Times New Roman",serif;
-  --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
   --ease:cubic-bezier(.22,.8,.24,1);
   --max:1320px; --gutter:clamp(20px,4vw,56px);
 }
@@ -232,6 +232,28 @@ footer{background:var(--band);color:#d9d4cc;padding:72px 0 28px}
   html:not(.force-motion) *,html:not(.force-motion) *::before,html:not(.force-motion) *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   html:not(.force-motion).js .manifesto .w{opacity:1}
 }
+
+/* ===== v3: white + bordeaux + marigold, 70s soft Fraunces + Instrument Sans ===== */
+:root{--primary:#7A0F1C;--primary-active:#5A0A14;--canvas:#ffffff;--surface:#ffffff;--gold:#E8A317;--gold-pale:#E8A317;--gold-soft:#FFC94A;--espresso:#5A0A14;--clay:#7A0F1C;--ink:#1E0A0C;--stone:#3F2427;--ash:#7D6466;--hairline:#EFE3E4;--band:#1E0A0C}
+body{background:#fff}
+h1,.h2,.item h3,.chapter h3,.card .time,.addr b,.brand b,.word,.stats dd,.manifesto p.big,.seal .core{font-variation-settings:"opsz" 144,"SOFT" 100}
+.hero{background:var(--primary);color:#fff;border-radius:0 0 48px 48px}
+.hero h1{font-weight:800;letter-spacing:-.03em;color:#fff;font-size:clamp(56px,7.6vw,120px)}.hero h1 .it{color:var(--gold);font-weight:300}
+.hero .lead{color:#F3D9DC}.hero .eyebrow{color:#F3D9DC}.stats{border-top-color:rgba(255,255,255,.18)}.stats dt{color:#E7B9BE}.stats dd{color:#fff;font-weight:600}
+.hero .btn-primary{background:var(--gold);color:var(--ink)}.hero .btn-primary:hover{background:var(--gold-soft)}.hero .link{color:#fff}
+.seal{background:var(--gold)}.seal text{fill:var(--ink)}.seal .core{color:var(--primary);font-weight:800}.seal .core small{color:var(--ink)}
+.announce{background:var(--ink);color:#F3D9DC;border-bottom:0}.dot.open{background:#5DD27A}.dot.open::after{border-color:#5DD27A}
+.nav{background:rgba(122,15,28,.97)}.nav.scrolled{border-bottom-color:transparent}.brand b{color:#fff;font-weight:800;font-style:normal}.brand span{color:#E7B9BE}.menu{color:#F3D9DC}.nav .btn-primary{background:var(--gold);color:var(--ink)}
+.manifesto{border-top:0}.manifesto p.big{font-weight:600;letter-spacing:-.02em}.manifesto .gold{color:var(--primary);font-style:normal;background:linear-gradient(transparent 62%,#FFD36B 62%)}
+.h2{font-weight:800;letter-spacing:-.03em}.h2 .it{color:var(--primary);font-weight:300}
+.vitrine{background:var(--gold);border-radius:48px 48px 0 0}.vitrine .eyebrow{color:var(--ink)}.item .num{background:var(--ink);color:var(--gold)}.item p{color:#5A3A0A}.item h3{font-weight:700}
+.item .ph.typo{background:var(--primary)}.typo .t{color:var(--gold);font-weight:800;font-style:normal}.typo .s{color:#F3D9DC}
+.circ{border-color:var(--ink);color:var(--ink)}.circ:hover{background:var(--ink);color:var(--gold)}.progress div{background:rgba(30,10,12,.2)}
+.history{background:#fff}.chapter .k{color:var(--primary)}.chapter h3{font-weight:700}
+.card{border:0;background:#fff;box-shadow:0 0 0 1.5px var(--hairline)}.card .time{color:var(--primary);font-weight:800}
+.visit{background:var(--primary)}.visit .h2 .it{color:var(--gold)}.visit .eyebrow{color:#F3D9DC}.hours{background:#fff}.hours tr.today td{color:var(--primary)}.tram{color:#F3D9DC}
+footer{background:var(--ink)}.word{-webkit-text-stroke:1.5px rgba(232,163,23,.45);font-weight:800;font-style:normal}
+.callbar .c1{background:var(--gold);color:var(--ink)}
 </style>
 </head>
 <body>
@@ -262,9 +284,9 @@ footer{background:var(--band);color:#d9d4cc;padding:72px 0 28px}
     <div class="wrap hero-grid">
       <div>
         <div class="eyebrow rule h-fade">Nº 72 — Campo de Ourique, Lisboa</div>
-        <h1 aria-label="Feito por nós, desde 1976.">
-          <span class="ln"><span>Feito por nós,</span></span>
-          <span class="ln"><span class="it">desde 1976.</span></span>
+        <h1 aria-label="Pastelaria Lomar, desde 1976.">
+          <span class="ln"><span>Pastelaria Lomar</span></span>
+          <span class="ln"><span class="it">desde 1976</span></span>
         </h1>
         <p class="lead h-fade">A pastelaria de bairro de Campo de Ourique, onde os bolos e os cremes continuam a ser feitos na casa, da mesma forma de sempre.</p>
         <div class="hero-cta h-fade">
@@ -282,7 +304,7 @@ footer{background:var(--band);color:#d9d4cc;padding:72px 0 28px}
           <img id="heroImg" src="https://images.unsplash.com/photo-1752007085380-a32cb3c9fb17?auto=format&fit=crop&w=1300&q=80" alt="Pastéis de nata acabados de sair do forno, com a superfície caramelizada" fetchpriority="high">
         </div>
         <div class="seal" id="seal" aria-hidden="true">
-          <svg viewBox="0 0 150 150"><defs><path id="circ" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text><textPath href="#circ">Feito na casa · Desde 1976 · Feito na casa · Desde 1976 ·</textPath></text></svg>
+          <svg viewBox="0 0 150 150"><defs><path id="circ" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text><textPath href="#circ">Fabrico próprio · Desde 1976 · Fabrico próprio · Desde 1976 ·</textPath></text></svg>
           <div class="core">Lomar<small>1976</small></div>
         </div>
         <span class="caption">Pastéis de nata · todos os dias</span>
@@ -303,7 +325,7 @@ footer{background:var(--band);color:#d9d4cc;padding:72px 0 28px}
     <div class="wrap vhead">
       <div>
         <div class="eyebrow rule reveal">Da nossa vitrine</div>
-        <h2 class="h2 reveal" style="margin-top:18px">Os clássicos que saem <span class="it">todos os dias</span> do forno.</h2>
+        <h2 class="h2 reveal" style="margin-top:18px">Vitrine</h2>
       </div>
       <div class="arrows reveal">
         <button class="circ" id="prev" aria-label="Anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
@@ -351,7 +373,7 @@ footer{background:var(--band);color:#d9d4cc;padding:72px 0 28px}
       <div class="chapters">
         <div class="intro">
           <div class="eyebrow rule reveal">A nossa história</div>
-          <h2 class="h2 reveal">Uma pastelaria de bairro, <span class="it">com receitas de sempre.</span></h2>
+          <h2 class="h2 reveal">Desde 1976</h2>
         </div>
         <article class="chapter on" data-i="0" data-yr="1976">
           <div class="m-img"><img loading="lazy" src="https://images.unsplash.com/photo-1705782713700-831d23a590e1?auto=format&fit=crop&w=900&q=75" alt="Pasteleiro atrás de um balcão de vidro com pastéis de nata"></div>
@@ -381,9 +403,9 @@ footer{background:var(--band);color:#d9d4cc;padding:72px 0 28px}
       <div class="day-head">
         <div>
           <div class="eyebrow rule reveal">Na Lomar</div>
-          <h2 class="h2 reveal" style="margin-top:18px">Do pequeno-almoço <span class="it">ao lanche.</span></h2>
+          <h2 class="h2 reveal" style="margin-top:18px">Na Lomar</h2>
         </div>
-        <p class="lead reveal">No coração de Campo de Ourique — para começar o dia, para uma pausa ou para levar.</p>
+        <p class="lead reveal">Pequeno-almoço, fabrico próprio e para levar, em Campo de Ourique.</p>
       </div>
       <div class="cards">
         <article class="card reveal">
@@ -406,7 +428,7 @@ footer{background:var(--band);color:#d9d4cc;padding:72px 0 28px}
   <section class="visit" id="visitar">
     <div class="wrap">
       <div class="eyebrow rule reveal">Horário &amp; morada</div>
-      <h2 class="h2 reveal" style="margin-top:18px">Venha <span class="it">provar.</span></h2>
+      <h2 class="h2 reveal" style="margin-top:18px">Horário <span class="it">&amp; morada</span></h2>
       <div class="visit-grid">
         <div class="hours reveal">
           <div class="now"><span class="dot" id="dot2"></span><span id="nowText">Horário</span></div>
@@ -423,7 +445,7 @@ footer{background:var(--band);color:#d9d4cc;padding:72px 0 28px}
         </div>
         <div class="reveal">
           <div class="map"><iframe title="Mapa — Pastelaria Lomar, Rua Tomás da Anunciação 72, Lisboa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Pastelaria%20Lomar%2C%20Rua%20Tom%C3%A1s%20da%20Anuncia%C3%A7%C3%A3o%2072%2C%20Lisboa&output=embed"></iframe></div>
-          <div class="tram"><img loading="lazy" src="https://images.unsplash.com/photo-1599069158346-684fee0e414a?auto=format&fit=crop&w=200&q=70" alt="Elétrico amarelo de Lisboa"><span>Campo de Ourique é o fim da linha do elétrico 28 — uma boa desculpa para uma paragem doce.</span></div>
+          <div class="tram"><img loading="lazy" src="https://images.unsplash.com/photo-1599069158346-684fee0e414a?auto=format&fit=crop&w=200&q=70" alt="Elétrico amarelo de Lisboa"><span>Campo de Ourique — fim da linha do elétrico 28.</span></div>
         </div>
       </div>
     </div>

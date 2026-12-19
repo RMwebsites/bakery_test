@@ -50,3 +50,11 @@ GSAP 3 + ScrollTrigger. Calm, editorial, never bouncy:
 - Scroll: fade + 24px rise for blocks; the manifesto paragraph lights up word by word with scroll; history images cross-fade as each chapter becomes active; gentle parallax on large photos (≤ 8%).
 - Hover: image zoom ≤ 1.04, arrow nudge 4px, underline draws left→right.
 - Everything disabled under `prefers-reduced-motion`; content is fully visible if GSAP fails to load.
+
+
+## v3 (dez 2026) — current
+- **Palette:** Bordeaux #7A0F1C · marigold #E8A317 · white. No beige, cream or pastel backgrounds.
+- **Typography:** Fraunces 800 SOFT 100 (1970s pastry-shop lettering) + Instrument Sans.
+- **Slogan policy:** only the client's own words from Instagram. None (empty bio) → "Pastelaria Lomar, desde 1976".
+- Section titles are plain labels (Áreas, Como funciona, Horário & morada) — no invented taglines.
+- Motion unchanged: calm GSAP reveals, no bounce/spin, off under reduced motion (`?motion` to preview).
