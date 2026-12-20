@@ -58,3 +58,8 @@ GSAP 3 + ScrollTrigger. Calm, editorial, never bouncy:
 - **Slogan policy:** only the client's own words from Instagram. None (empty bio) → "Pastelaria Lomar, desde 1976".
 - Section titles are plain labels (Áreas, Como funciona, Horário & morada) — no invented taglines.
 - Motion unchanged: calm GSAP reveals, no bounce/spin, off under reduced motion (`?motion` to preview).
+
+## v4 (20 dez 2026) — current
+- Instagram @pastelaria.lomar checked: no consistent brand palette (photos only), so the v3 palette stays.
+- **SEO (googleopt):** canonical, Open Graph complete, JSON-LD (only confirmed facts), `sitemap.xml`, `robots.txt`, width/height on every image. `noindex` is ON while the client hasn't approved the prototype — remove it at launch.
+- **60fps:** no backdrop blur on sticky/fixed bars; inline GSAP tuned (rAF nav, diffed word reveal, force3D, scrub .4 parallax, rail bar moved by transform only, seal no longer rotates).

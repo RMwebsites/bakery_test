@@ -3,11 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pastelaria Lomar — Fabrico próprio desde 1976 · Campo de Ourique, Lisboa</title>
+<title>Pastelaria Lomar | Pastelaria em Campo de Ourique, Lisboa</title>
 <meta name="description" content="Pastelaria de bairro em Campo de Ourique desde 1976. Pastéis de nata, mil-folhas, línguas de veado e cremes feitos na casa. Rua Tomás da Anunciação, 72, Lisboa.">
 <meta property="og:title" content="Pastelaria Lomar — Feito por nós, desde 1976">
 <meta property="og:description" content="Fabrico próprio em Campo de Ourique, Lisboa. Horário, vitrine e como chegar.">
 <meta property="og:image" content="https://images.unsplash.com/photo-1752007085380-a32cb3c9fb17?auto=format&fit=crop&w=1200&h=630&q=80">
+<!-- SEO (googleopt) -->
+<link rel="canonical" href="https://rmwebsites.github.io/bakery_test/">
+<!-- Protótipo ainda não aprovado pelo cliente: retirar a linha seguinte no lançamento (domínio próprio). -->
+<meta name="robots" content="noindex, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:site_name" content="Pastelaria Lomar">
+<meta property="og:url" content="https://rmwebsites.github.io/bakery_test/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Bakery",
+ "name": "Pastelaria Lomar",
+ "foundingDate": "1976",
+ "telephone": "+351213858417",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "Rua Tomás da Anunciação, 72",
+  "addressLocality": "Lisboa",
+  "addressCountry": "PT",
+  "postalCode": "1350-092"
+ },
+ "sameAs": [
+  "https://www.instagram.com/pastelaria.lomar/"
+ ],
+ "description": "Pastelaria de bairro em Campo de Ourique desde 1976. Pastéis de nata, mil-folhas, línguas de veado e cremes feitos na casa. Rua Tomás da Anunciação, 72, Lisboa.",
+ "url": "https://rmwebsites.github.io/bakery_test/",
+ "image": "https://images.unsplash.com/photo-1752007085380-a32cb3c9fb17?auto=format&fit=crop&w=1200&h=630&q=80"
+}
+</script>
+<!-- /SEO -->
 <meta name="theme-color" content="#f7f1e8">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%237a2e1f'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-style='italic' text-anchor='middle' fill='%23f7f1e8'%3EL%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -254,6 +286,11 @@ h1,.h2,.item h3,.chapter h3,.card .time,.addr b,.brand b,.word,.stats dd,.manife
 .visit{background:var(--primary)}.visit .h2 .it{color:var(--gold)}.visit .eyebrow{color:#F3D9DC}.hours{background:#fff}.hours tr.today td{color:var(--primary)}.tram{color:#F3D9DC}
 footer{background:var(--ink)}.word{-webkit-text-stroke:1.5px rgba(232,163,23,.45);font-weight:800;font-style:normal}
 .callbar .c1{background:var(--gold);color:var(--ink)}
+
+/* ===== perf (60fps): no live backdrop blur on sticky/fixed bars (it repaints every scroll frame); moving layers promoted ===== */
+.nav,.callbar,.caption{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.nav{will-change:transform}
+.seal svg{animation:none!important}
 </style>
 </head>
 <body>
@@ -301,7 +338,7 @@ footer{background:var(--ink)}.word{-webkit-text-stroke:1.5px rgba(232,163,23,.45
       </div>
       <div class="hero-media">
         <div class="hero-frame" id="heroFrame">
-          <img id="heroImg" src="https://images.unsplash.com/photo-1752007085380-a32cb3c9fb17?auto=format&fit=crop&w=1300&q=80" alt="Pastéis de nata acabados de sair do forno, com a superfície caramelizada" fetchpriority="high">
+          <img width="1300" height="1950" id="heroImg" src="https://images.unsplash.com/photo-1752007085380-a32cb3c9fb17?auto=format&fit=crop&w=1300&q=80" alt="Pastéis de nata acabados de sair do forno, com a superfície caramelizada" fetchpriority="high">
         </div>
         <div class="seal" id="seal" aria-hidden="true">
           <svg viewBox="0 0 150 150"><defs><path id="circ" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text><textPath href="#circ">Fabrico próprio · Desde 1976 · Fabrico próprio · Desde 1976 ·</textPath></text></svg>
@@ -334,11 +371,11 @@ footer{background:var(--ink)}.word{-webkit-text-stroke:1.5px rgba(232,163,23,.45
     </div>
     <div class="rail" id="rail" tabindex="0" aria-label="Produtos da vitrine">
       <article class="item">
-        <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1618250713296-ee011768e525?auto=format&fit=crop&w=760&q=80" alt="Um pastel de nata num prato branco"><span class="num">01</span></div>
+        <div class="ph"><img width="760" height="570" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1618250713296-ee011768e525?auto=format&fit=crop&w=760&q=80" alt="Um pastel de nata num prato branco"><span class="num">01</span></div>
         <h3>Pastéis de nata</h3><p>Saem do forno todos os dias.</p>
       </article>
       <article class="item">
-        <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1587122569949-ae6e755c6bdc?auto=format&fit=crop&w=760&q=80" alt="Fatia de mil-folhas com camadas de massa folhada e creme"><span class="num">02</span></div>
+        <div class="ph"><img width="760" height="498" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1587122569949-ae6e755c6bdc?auto=format&fit=crop&w=760&q=80" alt="Fatia de mil-folhas com camadas de massa folhada e creme"><span class="num">02</span></div>
         <h3>Mil-folhas</h3><p>Um clássico da vitrine.</p>
       </article>
       <article class="item">
@@ -346,15 +383,15 @@ footer{background:var(--ink)}.word{-webkit-text-stroke:1.5px rgba(232,163,23,.45
         <h3>Línguas de veado</h3><p>Da vitrine, como sempre.</p>
       </article>
       <article class="item">
-        <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1609889132680-4e2ea2befbef?auto=format&fit=crop&w=760&q=80" alt="Pães de leite dourados num cesto"><span class="num">04</span></div>
+        <div class="ph"><img width="760" height="509" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1609889132680-4e2ea2befbef?auto=format&fit=crop&w=760&q=80" alt="Pães de leite dourados num cesto"><span class="num">04</span></div>
         <h3>Pães de leite</h3><p>Macios, para o lanche.</p>
       </article>
       <article class="item">
-        <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=760&q=80" alt="Croissants dourados sobre papel"><span class="num">05</span></div>
+        <div class="ph"><img width="760" height="507" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=760&q=80" alt="Croissants dourados sobre papel"><span class="num">05</span></div>
         <h3>Croissants</h3><p>Simples ou recheados.</p>
       </article>
       <article class="item">
-        <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1534432182912-63863115e106?auto=format&fit=crop&w=760&q=80" alt="Bolos e pastéis numa vitrine de pastelaria"><span class="num">06</span></div>
+        <div class="ph"><img width="760" height="1140" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1534432182912-63863115e106?auto=format&fit=crop&w=760&q=80" alt="Bolos e pastéis numa vitrine de pastelaria"><span class="num">06</span></div>
         <h3>Bolos com cremes da casa</h3><p>Creme de pasteleiro e doce de ovo feitos por nós.</p>
       </article>
     </div>
@@ -365,9 +402,9 @@ footer{background:var(--ink)}.word{-webkit-text-stroke:1.5px rgba(232,163,23,.45
   <section class="history" id="historia">
     <div class="wrap hist-grid">
       <div class="hist-media" id="histMedia" aria-hidden="true">
-        <img class="on" src="https://images.unsplash.com/photo-1705782713700-831d23a590e1?auto=format&fit=crop&w=1000&q=80" alt="">
-        <img src="https://images.unsplash.com/photo-1620830958756-46335282c574?auto=format&fit=crop&w=1000&q=80" alt="">
-        <img src="https://images.unsplash.com/photo-1585208798174-6cedd86e019a?auto=format&fit=crop&w=1000&q=80" alt="">
+        <img width="1000" height="1500" class="on" src="https://images.unsplash.com/photo-1705782713700-831d23a590e1?auto=format&fit=crop&w=1000&q=80" alt="">
+        <img width="1000" height="667" src="https://images.unsplash.com/photo-1620830958756-46335282c574?auto=format&fit=crop&w=1000&q=80" alt="">
+        <img width="1000" height="665" src="https://images.unsplash.com/photo-1585208798174-6cedd86e019a?auto=format&fit=crop&w=1000&q=80" alt="">
         <span class="yr" id="yr">1976</span>
       </div>
       <div class="chapters">
@@ -376,19 +413,19 @@ footer{background:var(--ink)}.word{-webkit-text-stroke:1.5px rgba(232,163,23,.45
           <h2 class="h2 reveal">Desde 1976</h2>
         </div>
         <article class="chapter on" data-i="0" data-yr="1976">
-          <div class="m-img"><img loading="lazy" src="https://images.unsplash.com/photo-1705782713700-831d23a590e1?auto=format&fit=crop&w=900&q=75" alt="Pasteleiro atrás de um balcão de vidro com pastéis de nata"></div>
+          <div class="m-img"><img width="900" height="1350" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1705782713700-831d23a590e1?auto=format&fit=crop&w=900&q=75" alt="Pasteleiro atrás de um balcão de vidro com pastéis de nata"></div>
           <span class="k">1976</span>
           <h3>Abre portas em Campo de Ourique.</h3>
           <p>A Lomar abriu em 1976 e, desde então, é a pastelaria de bairro de Campo de Ourique.</p>
         </article>
         <article class="chapter" data-i="1" data-yr="Na casa">
-          <div class="m-img"><img loading="lazy" src="https://images.unsplash.com/photo-1620830958756-46335282c574?auto=format&fit=crop&w=900&q=75" alt="Pão e bolos numa vitrine de vidro"></div>
+          <div class="m-img"><img width="900" height="600" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1620830958756-46335282c574?auto=format&fit=crop&w=900&q=75" alt="Pão e bolos numa vitrine de vidro"></div>
           <span class="k">Fabrico próprio</span>
           <h3>Os cremes continuam a ser feitos por nós.</h3>
           <p>O creme de pasteleiro e o doce de ovo são feitos na casa — da mesma forma de sempre.</p>
         </article>
         <article class="chapter" data-i="2" data-yr="Hoje">
-          <div class="m-img"><img loading="lazy" src="https://images.unsplash.com/photo-1585208798174-6cedd86e019a?auto=format&fit=crop&w=900&q=75" alt="Elétrico amarelo numa rua histórica de Lisboa"></div>
+          <div class="m-img"><img width="900" height="598" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1585208798174-6cedd86e019a?auto=format&fit=crop&w=900&q=75" alt="Elétrico amarelo numa rua histórica de Lisboa"></div>
           <span class="k">Hoje</span>
           <h3>Parte do dia a dia do bairro.</h3>
           <p>Há quase 50 anos, do café da manhã ao lanche, a Lomar faz parte da rotina de Campo de Ourique.</p>
@@ -409,15 +446,15 @@ footer{background:var(--ink)}.word{-webkit-text-stroke:1.5px rgba(232,163,23,.45
       </div>
       <div class="cards">
         <article class="card reveal">
-          <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1515823662972-da6a2e4d3002?auto=format&fit=crop&w=800&q=75" alt="Café com croissants e pastéis numa mesa"></div>
+          <div class="ph"><img width="800" height="1200" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1515823662972-da6a2e4d3002?auto=format&fit=crop&w=800&q=75" alt="Café com croissants e pastéis numa mesa"></div>
           <div class="bd"><div class="time">07:30</div><h3>Pequeno-almoço</h3><p>Um café e um bolo acabado de fazer para começar o dia.</p></div>
         </article>
         <article class="card reveal">
-          <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1787191346424-175f90780325?auto=format&fit=crop&w=800&q=75" alt="Tabuleiro de pastéis de nata com a superfície caramelizada"></div>
+          <div class="ph"><img width="800" height="533" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1787191346424-175f90780325?auto=format&fit=crop&w=800&q=75" alt="Tabuleiro de pastéis de nata com a superfície caramelizada"></div>
           <div class="bd"><div class="time it">na casa</div><h3>Fabrico próprio</h3><p>Bolos e cremes feitos na casa, com as receitas de sempre.</p></div>
         </article>
         <article class="card reveal">
-          <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1767345260351-a4c04f0162cb?auto=format&fit=crop&w=800&q=75" alt="Três pastéis de nata num prato decorado"></div>
+          <div class="ph"><img width="800" height="1200" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1767345260351-a4c04f0162cb?auto=format&fit=crop&w=800&q=75" alt="Três pastéis de nata num prato decorado"></div>
           <div class="bd"><div class="time it">para levar</div><h3>Para levar</h3><p>Leve os seus clássicos para casa ou para o escritório.</p></div>
         </article>
       </div>
@@ -445,7 +482,7 @@ footer{background:var(--ink)}.word{-webkit-text-stroke:1.5px rgba(232,163,23,.45
         </div>
         <div class="reveal">
           <div class="map"><iframe title="Mapa — Pastelaria Lomar, Rua Tomás da Anunciação 72, Lisboa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Pastelaria%20Lomar%2C%20Rua%20Tom%C3%A1s%20da%20Anuncia%C3%A7%C3%A3o%2072%2C%20Lisboa&output=embed"></iframe></div>
-          <div class="tram"><img loading="lazy" src="https://images.unsplash.com/photo-1599069158346-684fee0e414a?auto=format&fit=crop&w=200&q=70" alt="Elétrico amarelo de Lisboa"><span>Campo de Ourique — fim da linha do elétrico 28.</span></div>
+          <div class="tram"><img width="200" height="133" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1599069158346-684fee0e414a?auto=format&fit=crop&w=200&q=70" alt="Elétrico amarelo de Lisboa"><span>Campo de Ourique — fim da linha do elétrico 28.</span></div>
         </div>
       </div>
     </div>
@@ -504,14 +541,16 @@ footer{background:var(--ink)}.word{-webkit-text-stroke:1.5px rgba(232,163,23,.45
   paint(); setInterval(paint, 60000);
 
   /* ---------- Nav: hairline + hide on scroll down ---------- */
-  const nav = document.getElementById('nav'); let lastY = scrollY;
-  addEventListener('scroll', () => {
-    const y = scrollY;
-    nav.classList.toggle('scrolled', y > 10);
-    nav.classList.toggle('hide', y > 600 && y > lastY + 4);
-    if (y < lastY - 4) nav.classList.remove('hide');
+  // read scroll once per frame and touch the DOM only when a state changes (60fps)
+  const nav = document.getElementById('nav'); let lastY = scrollY, ticking = false, sc = null, hd = false;
+  const navUpd = () => {
+    ticking = false; const y = scrollY, s = y > 10;
+    if (s !== sc) { sc = s; nav.classList.toggle('scrolled', s); }
+    let h = hd; if (y > 600 && y > lastY + 4) h = true; if (y < lastY - 4) h = false;
+    if (h !== hd) { hd = h; nav.classList.toggle('hide', h); }
     lastY = y;
-  }, {passive:true});
+  };
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(navUpd); } }, {passive:true});
 
   /* ---------- Vitrine rail: arrows, drag, progress ---------- */
   const rail = document.getElementById('rail'), bar = document.getElementById('bar');
@@ -519,13 +558,16 @@ footer{background:var(--ink)}.word{-webkit-text-stroke:1.5px rgba(232,163,23,.45
   const step = () => rail.querySelector('.item').getBoundingClientRect().width + 24;
   prev.onclick = () => rail.scrollBy({left:-step(), behavior: reduce?'auto':'smooth'});
   next.onclick = () => rail.scrollBy({left: step(), behavior: reduce?'auto':'smooth'});
+  // width only changes on resize; scrolling the rail moves the bar with a transform alone
+  let w = 1, max = 0, railTick = false;
+  const measure = () => { max = rail.scrollWidth - rail.clientWidth; w = Math.max(.12, rail.clientWidth/rail.scrollWidth); bar.style.width = (w*100)+'%'; upd(); };
   const upd = () => {
-    const max = rail.scrollWidth - rail.clientWidth, p = max>0 ? rail.scrollLeft/max : 0;
-    const w = Math.max(.12, rail.clientWidth/rail.scrollWidth);
-    bar.style.width = (w*100)+'%'; bar.style.transform = `translateX(${p*(1/w-1)*100}%)`;
+    railTick = false; const p = max>0 ? rail.scrollLeft/max : 0;
+    bar.style.transform = `translate3d(${p*(1/w-1)*100}%,0,0)`;
     prev.disabled = rail.scrollLeft < 4; next.disabled = rail.scrollLeft > max-4;
   };
-  rail.addEventListener('scroll', upd, {passive:true}); addEventListener('resize', upd); upd();
+  rail.addEventListener('scroll', () => { if (!railTick) { railTick = true; requestAnimationFrame(upd); } }, {passive:true});
+  addEventListener('resize', measure); measure();
   let down=false, sx=0, sl=0, moved=false;
   rail.addEventListener('pointerdown', e => { if(e.pointerType!=='mouse') return; down=true; moved=false; sx=e.clientX; sl=rail.scrollLeft; });
   addEventListener('pointermove', e => { if(!down) return; const dx=e.clientX-sx; if(Math.abs(dx)>4){moved=true; rail.classList.add('drag');} rail.scrollLeft = sl-dx; });
@@ -559,6 +601,7 @@ footer{background:var(--ink)}.word{-webkit-text-stroke:1.5px rgba(232,163,23,.45
   document.documentElement.classList.add('js');
   gsap.registerPlugin(ScrollTrigger);
   gsap.ticker.lagSmoothing(0);
+  gsap.config({force3D:true}); ScrollTrigger.config({ignoreMobileResize:true});
   const E = 'power3.out';
 
   // Load sequence
@@ -567,21 +610,23 @@ footer{background:var(--ink)}.word{-webkit-text-stroke:1.5px rgba(232,163,23,.45
     .fromTo('#heroFrame', {clipPath:'inset(100% 0% 0% 0% round 40px)'}, {clipPath:'inset(0% 0% 0% 0% round 40px)', duration:1.5, ease:'power4.inOut', clearProps:'clipPath'}, 0)
     .from('#heroImg', {scale:1.18, duration:1.9}, 0)
     .from('.h-fade', {y:22, opacity:0, duration:.9, stagger:.09}, .45)
-    .from('#seal', {scale:.6, opacity:0, rotate:-40, duration:1.2}, .9)
+    .from('#seal', {scale:.85, opacity:0, duration:1.2}, .9)
     .from('.caption', {y:12, opacity:0, duration:.7}, 1.2);
   setTimeout(() => tl.progress(1), 2600);
   document.addEventListener('visibilitychange', () => { if (!document.hidden && tl.progress() < 1) tl.progress(1); });
 
   addEventListener('load', () => ScrollTrigger.refresh());
   // Gentle parallax on the hero photo
-  gsap.to('#heroImg', {yPercent:7, ease:'none', scrollTrigger:{trigger:'.hero', start:'top top', end:'bottom top', scrub:true}});
+  document.getElementById('heroImg').style.willChange = 'transform';
+  gsap.to('#heroImg', {yPercent:7, ease:'none', scrollTrigger:{trigger:'.hero', start:'top top', end:'bottom top', scrub:.4}});
 
   // Manifesto: words light up with scroll
   ScrollTrigger.create({trigger:man, start:'top 80%', end:'bottom 45%', scrub:true,
-    onUpdate: s => { const n = Math.round(s.progress*words.length); words.forEach((w,i)=>w.classList.toggle('on', i<n)); }});
+    onUpdate: (() => { let lit = 0; return s => { const n = Math.round(s.progress*words.length); if (n === lit) return;
+      for (let i = Math.min(n,lit); i < Math.max(n,lit); i++) words[i].classList.toggle('on', i<n); lit = n; }; })()});
 
   // Generic reveals
-  gsap.utils.toArray('.reveal').forEach(el => gsap.from(el, {y:28, opacity:0, duration:1, ease:E, scrollTrigger:{trigger:el, start:'top 88%', once:true}}));
+  gsap.utils.toArray('.reveal').forEach(el => gsap.from(el, {y:28, opacity:0, duration:1, ease:E, clearProps:'transform', scrollTrigger:{trigger:el, start:'top 88%', once:true}}));
 
   // Vitrine items cascade in
   gsap.from('.item', {x:60, opacity:0, duration:1.1, stagger:.09, ease:E, scrollTrigger:{trigger:'#rail', start:'top 85%', once:true}});
@@ -590,7 +635,7 @@ footer{background:var(--ink)}.word{-webkit-text-stroke:1.5px rgba(232,163,23,.45
   gsap.from('.visit', {yPercent:4, duration:1.2, ease:E, scrollTrigger:{trigger:'.visit', start:'top 95%', once:true}});
 
   // Footer wordmark drifts
-  gsap.fromTo('.word', {xPercent:-4}, {xPercent:2, ease:'none', scrollTrigger:{trigger:'footer', start:'top bottom', end:'bottom bottom', scrub:true}});
+  gsap.fromTo('.word', {xPercent:-4}, {xPercent:2, ease:'none', scrollTrigger:{trigger:'footer', start:'top bottom', end:'bottom bottom', scrub:.4}});
 })();
 </script>
 </body>
