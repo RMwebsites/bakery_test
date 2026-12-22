@@ -63,3 +63,6 @@ GSAP 3 + ScrollTrigger. Calm, editorial, never bouncy:
 - Instagram @pastelaria.lomar checked: no consistent brand palette (photos only), so the v3 palette stays.
 - **SEO (googleopt):** canonical, Open Graph complete, JSON-LD (only confirmed facts), `sitemap.xml`, `robots.txt`, width/height on every image. `noindex` is ON while the client hasn't approved the prototype — remove it at launch.
 - **60fps:** no backdrop blur on sticky/fixed bars; inline GSAP tuned (rAF nav, diffed word reveal, force3D, scrub .4 parallax, rail bar moved by transform only, seal no longer rotates).
+
+## v5 (22 dez 2026)
+Current design. Now uses the shared motion.js. Original lettering kept (Fraunces 800 with the thin gold italic "desde 1976") beside one large nata photo; the page is much shorter. The outlined gold "Lomar" in the footer slides with the scroll exactly as before (asked for by Rafael). Vitrine is a plain list with one photo. Signature motion: "desde 1976" is written once, left to right.

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pastelaria Lomar | Pastelaria em Campo de Ourique, Lisboa</title>
 <meta name="description" content="Pastelaria de bairro em Campo de Ourique desde 1976. Pastéis de nata, mil-folhas, línguas de veado e cremes feitos na casa. Rua Tomás da Anunciação, 72, Lisboa.">
-<meta property="og:title" content="Pastelaria Lomar — Feito por nós, desde 1976">
+<meta property="og:title" content="Pastelaria Lomar, Feito por nós, desde 1976">
 <meta property="og:description" content="Fabrico próprio em Campo de Ourique, Lisboa. Horário, vitrine e como chegar.">
 <meta property="og:image" content="https://images.unsplash.com/photo-1752007085380-a32cb3c9fb17?auto=format&fit=crop&w=1200&h=630&q=80">
 <!-- SEO (googleopt) -->
@@ -47,595 +47,95 @@
 <link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..900,0..100;1,9..144,300..900,0..100&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --primary:#7a2e1f; --primary-active:#5f2217; --on-primary:#fff;
-  --stone:#4a4741; --clay:#6b443d; --espresso:#39221e;
-  --gold:#af751b; --ochre:#bc924c; --gold-soft:#ddaa61; --gold-pale:#ddbe78;
-  --canvas:#f7f1e8; --surface:#fff; --ink:#1c1b1a; --ash:#838280; --mute:#a8a5a0;
-  --hairline:#e1dcd3; --band:#19191c;
-  --r-sm:8px; --r-md:12px; --r-lg:24px; --r-xl:40px; --r-full:9999px;
-  --serif:"Fraunces",Georgia,"Times New Roman",serif;
-  --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --ease:cubic-bezier(.22,.8,.24,1);
-  --max:1320px; --gutter:clamp(20px,4vw,56px);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%}
-body{background:var(--canvas);color:var(--ink);font:400 18px/1.55 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:hidden}
-img{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-:focus-visible{outline:2px solid var(--primary);outline-offset:3px;border-radius:4px}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
-.eyebrow{font:600 12px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--stone)}
-.serif{font-family:var(--serif);font-weight:300;font-variation-settings:"opsz" 144;letter-spacing:-.01em}
-em,.it{font-style:italic}
-.h2{font:300 clamp(34px,4.4vw,60px)/1.06 var(--serif);font-variation-settings:"opsz" 144;letter-spacing:-.015em}
-.lead{font:300 clamp(20px,1.7vw,24px)/1.4 var(--serif);color:var(--stone)}
-.rule{display:inline-flex;align-items:center;gap:14px}
-.rule::before{content:"";width:44px;height:1px;background:currentColor;opacity:.5}
-
-/* Buttons */
-.btn{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 26px;border-radius:var(--r-full);font:600 16px/1 var(--sans);transition:background-color .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease)}
-.btn-primary{background:var(--primary);color:var(--on-primary)}
-.btn-primary:hover{background:var(--primary-active)}
-.btn-outline{border:1px solid var(--stone);color:var(--stone)}
-.btn-outline:hover{background:var(--stone);color:#fff}
-.btn .arr{display:inline-block;transition:transform .35s var(--ease)}
-.btn:hover .arr{transform:translateX(4px)}
-.link{position:relative;font:600 14px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--stone);padding:6px 0}
-.link::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform:scaleX(.3);transform-origin:left;transition:transform .45s var(--ease)}
-.link:hover::after{transform:scaleX(1)}
-
-/* Announcement + nav */
-.announce{border-bottom:1px solid var(--hairline);font:500 13px/1 var(--sans);color:var(--stone)}
-.announce .wrap{display:flex;justify-content:space-between;align-items:center;height:40px;gap:16px}
-.status{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--mute);position:relative}
-.dot.open{background:#3f8a4e}
-.dot.open::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:1px solid #3f8a4e;opacity:0;animation:ping 2.6s var(--ease) infinite}
-@keyframes ping{0%{transform:scale(.6);opacity:.7}80%,100%{transform:scale(1.6);opacity:0}}
-.nav{position:sticky;top:0;z-index:40;background:rgba(247,241,232,.88);backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);transition:transform .5s var(--ease),border-color .4s var(--ease);border-bottom:1px solid transparent}
-.nav.scrolled{border-bottom-color:var(--hairline)}
+*{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}html{-webkit-text-size-adjust:100%}
+body{font:400 18px/1.6 var(--sans);color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--focus,var(--primary));outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max,1240px);margin:0 auto;padding:0 var(--g)}
+:root{--g:clamp(20px,4vw,56px);--ease:cubic-bezier(.22,.8,.24,1)}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 14px;z-index:99;border-radius:8px}.skip:focus{left:8px}
+.eyebrow{font:700 12px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:var(--radius-btn,999px);font:700 16px/1 var(--sans);transition:background-color .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease),transform .3s var(--ease)}
+.btn:active{transform:scale(.98)}
+.nav{position:sticky;top:0;z-index:40;transition:transform .5s var(--ease),border-color .3s;border-bottom:1px solid transparent}
 .nav.hide{transform:translateY(-100%)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
-.brand{display:flex;align-items:baseline;gap:12px}
-.brand b{font:400 30px/1 var(--serif);font-style:italic;letter-spacing:-.02em;color:var(--primary)}
-.brand span{font:500 12px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ash)}
-.menu{display:flex;gap:36px;font:500 15px/1 var(--sans);color:var(--stone)}
-.menu a{position:relative;padding:8px 0}
-.menu a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
-.menu a:hover::after{transform:scaleX(1);transform-origin:left}
-.nav .btn{height:44px;padding:0 20px;font-size:15px}
-
-/* Hero */
-.hero{padding:clamp(40px,6vw,88px) 0 clamp(64px,8vw,120px)}
-.hero-grid{display:grid;grid-template-columns:1fr 1.02fr;gap:clamp(32px,5vw,88px);align-items:center}
-.hero h1{font:300 clamp(56px,8.2vw,124px)/.98 var(--serif);font-variation-settings:"opsz" 144;letter-spacing:-.025em;margin-top:28px}
-.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
-.hero h1 .ln>span{display:inline-block}
-.hero h1 .it{color:var(--primary)}
-.hero .lead{max-width:470px;margin-top:28px}
-.hero-cta{display:flex;align-items:center;gap:22px;margin-top:36px;flex-wrap:wrap}
-.stats{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:clamp(24px,4vw,56px);margin-top:48px;padding-top:24px;border-top:1px solid var(--hairline)}
-.stats dt{font:600 11px/1.2 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ash)}
-.stats dd{font:300 26px/1.2 var(--serif);margin-top:8px}
-.hero-media{position:relative}
-.hero-frame{position:relative;border-radius:var(--r-xl);overflow:hidden;aspect-ratio:4/4.9;background:var(--gold-pale)}
-.hero-frame img{position:absolute;inset:-6% 0;width:100%;height:112%;object-fit:cover}
-.seal{position:absolute;left:-46px;bottom:56px;width:150px;height:150px;border-radius:50%;background:var(--canvas);display:grid;place-items:center;box-shadow:0 10px 30px -12px rgba(57,34,30,.35)}
-.seal svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 60s linear infinite}
-.seal text{font:600 11.5px var(--sans);letter-spacing:.32em;fill:var(--clay);text-transform:uppercase}
-.seal .core{font:400 27px/1 var(--serif);font-style:italic;color:var(--primary);text-align:center}
-.seal .core small{display:block;font:600 10px/1 var(--sans);letter-spacing:.2em;color:var(--ash);font-style:normal;margin-top:6px}
-@keyframes spin{to{transform:rotate(360deg)}}
-.caption{position:absolute;right:22px;bottom:22px;background:rgba(247,241,232,.92);backdrop-filter:blur(8px);border-radius:var(--r-full);padding:8px 16px;font:500 13px/1 var(--sans);color:var(--stone)}
-
-/* Manifesto */
-.manifesto{padding:clamp(80px,11vw,160px) 0;border-top:1px solid var(--hairline)}
-.manifesto .eyebrow{margin-bottom:36px}
-.manifesto p.big{font:300 clamp(30px,4vw,58px)/1.16 var(--serif);font-variation-settings:"opsz" 144;letter-spacing:-.015em;max-width:1120px}
-.manifesto .w{opacity:1}
-.js .manifesto .w{opacity:.16;transition:opacity .25s linear}
-.js .manifesto .w.on{opacity:1}
-.manifesto .gold{color:var(--gold);font-style:italic}
-
-/* Vitrine */
-.vitrine{padding:clamp(72px,9vw,140px) 0 clamp(64px,8vw,120px);background:var(--surface);border-radius:var(--r-xl) var(--r-xl) 0 0}
-.vhead{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:48px}
-.vhead .lead{max-width:420px;margin-top:16px}
-.arrows{display:flex;gap:10px}
-.circ{width:52px;height:52px;border-radius:50%;border:1px solid var(--hairline);display:grid;place-items:center;color:var(--stone);transition:background-color .3s var(--ease),border-color .3s var(--ease),color .3s var(--ease)}
-.circ:hover{background:var(--stone);border-color:var(--stone);color:#fff}
-.circ:disabled{opacity:.35;pointer-events:none}
-.rail{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(260px,27vw,380px);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 var(--gutter) 8px;margin:0 auto;max-width:var(--max);cursor:grab;scroll-padding:0 var(--gutter)}
-.rail::-webkit-scrollbar{display:none}
-.rail.drag{cursor:grabbing;scroll-snap-type:none}
-.rail.drag a{pointer-events:none}
-.item{scroll-snap-align:start}
-.item .ph{position:relative;border-radius:var(--r-xl);overflow:hidden;aspect-ratio:4/5;background:var(--canvas)}
-.item .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
-.item:hover .ph img{transform:scale(1.04)}
-.item .num{position:absolute;top:18px;left:18px;background:var(--canvas);border-radius:var(--r-full);padding:7px 12px;font:600 11px/1 var(--sans);letter-spacing:.12em;color:var(--stone)}
-.item h3{font:300 30px/1.1 var(--serif);margin-top:20px;letter-spacing:-.01em}
-.item p{font-size:15px;color:var(--ash);margin-top:6px}
-.item .ph.typo{display:flex;flex-direction:column;justify-content:space-between;padding:28px;background:var(--gold-pale)}
-.typo .t{font:300 clamp(46px,5vw,64px)/.95 var(--serif);font-style:italic;color:var(--espresso)}
-.typo .s{font:500 13px/1.4 var(--sans);color:var(--clay);letter-spacing:.04em}
-.progress{max-width:var(--max);margin:36px auto 0;padding:0 var(--gutter)}
-.progress div{height:1px;background:var(--hairline);position:relative;overflow:hidden}
-.progress i{position:absolute;left:0;top:0;bottom:0;width:20%;background:var(--ink);transition:transform .2s linear;transform-origin:left}
-
-/* History (sticky) */
-.history{padding:clamp(80px,10vw,150px) 0;background:var(--surface)}
-.hist-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,104px);align-items:start}
-.hist-media{position:sticky;top:110px;border-radius:var(--r-xl);overflow:hidden;aspect-ratio:4/5;background:var(--canvas)}
-.hist-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity 1s var(--ease),transform 1.6s var(--ease)}
-.hist-media img.on{opacity:1;transform:scale(1)}
-.hist-media .yr{position:absolute;left:24px;bottom:20px;font:300 clamp(64px,7vw,104px)/1 var(--serif);font-style:italic;color:var(--canvas);text-shadow:0 2px 30px rgba(0,0,0,.25);transition:opacity .5s var(--ease)}
-.chapters .intro{margin-bottom:clamp(40px,8vh,96px)}
-.chapters .intro .h2{margin-top:20px}
-.chapter{min-height:62vh;display:flex;flex-direction:column;justify-content:center;border-top:1px solid var(--hairline);padding:48px 0;opacity:.35;transition:opacity .6s var(--ease)}
-.chapter.on{opacity:1}
-.chapter .k{font:600 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
-.chapter h3{font:300 clamp(30px,3.2vw,44px)/1.1 var(--serif);margin-top:16px;letter-spacing:-.01em}
-.chapter p{color:var(--stone);margin-top:16px;max-width:460px}
-.m-img{display:none}
-
-/* Day */
-.day{padding:clamp(80px,10vw,150px) 0}
-.day-head{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:end;margin-bottom:56px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.card{background:var(--surface);border:1px solid var(--hairline);border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column}
-.card .ph{aspect-ratio:16/11;overflow:hidden}
-.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
-.card:hover .ph img{transform:scale(1.04)}
-.card .bd{padding:24px 26px 28px}
-.card .time{font:300 34px/1 var(--serif);color:var(--gold)}
-.card h3{font:500 20px/1.3 var(--sans);margin-top:14px}
-.card p{font-size:16px;color:var(--stone);margin-top:8px}
-
-/* Visit band */
-.visit{background:var(--espresso);color:var(--canvas);padding:clamp(80px,10vw,150px) 0;border-radius:var(--r-xl) var(--r-xl) 0 0;position:relative;overflow:hidden}
-.visit .eyebrow{color:var(--gold-pale)}
-.visit .h2 .it{color:var(--gold-soft)}
-.visit-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(32px,5vw,80px);margin-top:56px;align-items:start}
-.hours{background:var(--canvas);color:var(--ink);border-radius:var(--r-lg);padding:32px}
-.hours .now{display:flex;align-items:center;gap:10px;font:500 15px/1.3 var(--sans);color:var(--stone);padding-bottom:20px;border-bottom:1px solid var(--hairline)}
-.hours table{width:100%;border-collapse:collapse;margin-top:8px}
-.hours td{padding:14px 0;border-bottom:1px solid var(--hairline);font-size:17px}
-.hours td:last-child{text-align:right;font-variant-numeric:tabular-nums;color:var(--stone)}
-.hours tr.today td{color:var(--primary);font-weight:600}
-.hours tr.today td:first-child::after{content:" · hoje";font-weight:400;color:var(--ash)}
-.addr{margin-top:28px;display:grid;gap:6px}
-.addr b{font:400 24px/1.25 var(--serif)}
-.addr span{color:var(--ash);font-size:15px}
-.hours .btns{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
-.hours .btn-outline{border-color:var(--hairline)}
-.map{border-radius:var(--r-lg);overflow:hidden;aspect-ratio:1/1;background:#2b1a17;position:relative}
-.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:sepia(.25) saturate(.85) contrast(1.02)}
-.tram{display:flex;gap:16px;align-items:center;margin-top:24px;color:var(--gold-pale);font-size:15px}
-.tram img{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:none}
-
-/* Footer */
-footer{background:var(--band);color:#d9d4cc;padding:72px 0 28px}
-.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
-.foot h4{font:600 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:16px}
-.foot a,.foot p{display:block;font-size:15px;padding:5px 0;color:#d9d4cc}
-.foot a:hover{color:#fff}
-.word{font:300 clamp(96px,20vw,300px)/.8 var(--serif);font-style:italic;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgba(247,241,232,.22);margin:64px 0 24px;white-space:nowrap;user-select:none}
-.legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.1);padding-top:22px;font-size:13px;color:var(--mute)}
-
-/* Mobile call bar */
+.nav .wrap{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.menu{display:flex;gap:28px;font-weight:600;font-size:15px}
+.menu a{position:relative}.menu a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}.menu a:hover::after{transform:scaleX(1)}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600}
+.dot{width:9px;height:9px;border-radius:50%;background:#9a9a9a;flex:none}.dot.open{background:#1F9D55}
+[data-intro-lines] .ln{display:block;overflow:hidden;padding:.22em .04em .12em 0;margin:-.22em -.04em -.12em 0}[data-intro-lines] .ln>span{display:inline-block}
+.m [data-intro]{opacity:0}.m [data-intro-lines] .ln>span{transform:translateY(112%)}.m [data-unveil]{clip-path:inset(100% 0 0 0)}
+[data-words] .w{transition:opacity .4s}.js [data-words] .w{opacity:.38}.js [data-words] .w.on{opacity:1}
+.hours table{width:100%;border-collapse:collapse}.hours td{padding:13px 0;border-bottom:1px solid var(--rule)}
+.hours td:last-child{text-align:right;font-variant-numeric:tabular-nums}.hours tr.today td{font-weight:800;color:var(--today,var(--primary))}
+.map{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--map-bg,#ddd)}.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ph{background:rgba(255,214,0,.28);outline:1px dashed currentColor;outline-offset:1px;padding:0 .25em;border-radius:3px;font-style:normal}
+footer{padding:28px 0 36px;font-size:14px}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .callbar{display:none}
+.ar{display:inline-block;width:.72em;height:.72em;flex:none;background:currentColor;-webkit-mask:var(--ar) center/contain no-repeat;mask:var(--ar) center/contain no-repeat;--ar:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23000' stroke-width='1.8'%3E%3Cpath d='M2 10 10 2M3.5 2H10v6.5'/%3E%3C/svg%3E")}
+@media (max-width:1024px){.menu{display:none}}
+@media (max-width:640px){.hours td:last-child{white-space:nowrap}.actions .btn,.vbtns .btn{padding:0 14px;font-size:15px}.actions,.vbtns{gap:10px}.nav .status{display:none}.callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px;padding:8px;border-radius:var(--cb-r,999px);background:var(--callbar,#111);box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}.callbar a{flex:1;min-height:46px;border-radius:calc(var(--cb-r,999px) - 5px);display:grid;place-items:center;font-weight:800;color:#fff;font-size:15px}.callbar .c1{background:var(--callbar-1,var(--primary));color:var(--callbar-1-ink,#fff)}footer{padding-bottom:100px}}
+@media (prefers-reduced-motion:reduce){html:not(.force-motion) *{animation:none!important;transition:none!important}}
 
-/* Responsive */
-@media (max-width:1024px){
-  .menu{display:none}
-  .hero-grid,.hist-grid,.visit-grid,.day-head{grid-template-columns:1fr}
-  .hero-media{max-width:620px}
-  .seal{left:auto;right:16px;top:16px;bottom:auto;width:112px;height:112px}
-  .seal .core{font-size:23px}
-  .cards{grid-template-columns:1fr 1fr}
-  .hist-media{display:none}
-  .m-img{display:block;border-radius:var(--r-lg);overflow:hidden;aspect-ratio:16/10;margin-bottom:24px}
-  .m-img img{width:100%;height:100%;object-fit:cover}
-  .chapter{min-height:0;opacity:1}
-  .foot{grid-template-columns:1fr 1fr}
-}
-@media (max-width:640px){
-  body{font-size:17px}
-  .announce .addr-short{display:none}
-  .brand span{display:none}
-  .nav .btn{display:none}
-  .stats{grid-template-columns:repeat(3,1fr);gap:16px}
-  .stats dd{font-size:20px}
-  .cards{grid-template-columns:1fr}
-  .caption{display:none}
-  .hours{padding:24px}
-  .foot{grid-template-columns:1fr}
-  .callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px;padding:8px;background:rgba(25,25,28,.92);backdrop-filter:blur(12px);border-radius:var(--r-full);box-shadow:0 12px 30px -10px rgba(0,0,0,.5)}
-  .callbar a{flex:1;height:46px;border-radius:var(--r-full);display:grid;place-items:center;font:600 15px/1 var(--sans)}
-  .callbar .c1{background:var(--primary);color:#fff}
-  .callbar .c2{color:#fff}
-  footer{padding-bottom:96px}
-}
-@media (prefers-reduced-motion:reduce){
-  html:not(.force-motion) *,html:not(.force-motion) *::before,html:not(.force-motion) *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  html:not(.force-motion).js .manifesto .w{opacity:1}
-}
+:root{--gold-1:#E8A317;--bord:#7A0F1C;--deep:#4E0912;--gold:#F0AE22;--bg:#fff;--ink:#1E0A0C;--body:#3F2427;--muted:#7D6466;--rule:#E7D9DA;--primary:#7A0F1C;--today:#F0AE22;--serif:"Fraunces",Georgia,serif;--sans:"Instrument Sans",system-ui,sans-serif;--callbar:#1E0A0C;--callbar-1:#F0AE22;--callbar-1-ink:#1E0A0C}
+h1,h2,h3{font-family:var(--serif);font-variation-settings:"SOFT" 100,"opsz" 144;font-weight:800;letter-spacing:-.03em}h2{font-size:clamp(42px,6vw,88px);line-height:.98}
+.sec{padding:clamp(76px,9vw,132px) 0}
+.nav{background:var(--bord);color:#fff}.brand{font:800 27px/1 var(--serif);font-variation-settings:"SOFT" 100;letter-spacing:-.02em}.dot{background:#D9A5AB}.dot.open{background:#8BE0A8}
+.b-g{background:var(--gold);color:var(--ink)}.b-g:hover{background:#fff}.b-l{border:1.5px solid rgba(255,255,255,.65);color:#fff}.b-l:hover{background:#fff;color:var(--ink)}
+/* hero: the clean gold "desde 1976" and one sharp photo */
+.hero{background:var(--bord);color:#fff;display:grid;grid-template-columns:1.08fr .92fr;min-height:min(calc(100svh - 72px),800px)}
+.hero .t{padding:clamp(40px,5vw,80px) clamp(24px,4vw,64px) clamp(40px,5vw,80px) max(var(--g),calc((100vw - 1240px)/2 + var(--g)));align-self:center}
+.hero h1{font-variation-settings:"opsz" 144;font-size:clamp(58px,8.3vw,124px);line-height:.96}.hero h1 .ln+.ln{margin-top:-.3em}
+.yr{display:block;width:max-content;font-style:italic;font-weight:300;color:var(--gold-1);letter-spacing:-.03em;margin-top:.02em;padding:0 .08em .12em 0}.m .yr{clip-path:inset(0 100% 0 0)}
+.hero p{font-size:21px;max-width:32ch;margin-top:18px;line-height:1.5}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero figure{position:relative;overflow:hidden}.hero figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+/* footer wordmark, outlined in gold as before */
+.word{font:800 clamp(96px,20vw,300px)/.8 var(--serif);font-variation-settings:"opsz" 144,"SOFT" 100;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px rgba(232,163,23,.45);margin:0 0 24px;padding-top:.12em;white-space:nowrap;user-select:none}
+/* vitrine: a plain list and one photo */
+.vit{background:var(--gold);color:var(--ink)}.vit .g{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,80px);margin-top:32px;align-items:stretch}
+.vit ul{list-style:none;border-top:2px solid var(--ink)}.vit li button{width:100%;text-align:left;display:grid;grid-template-columns:1fr auto;align-items:center;gap:16px;padding:16px 0;border-bottom:2px solid var(--ink)}.vit li b{display:block;font:800 clamp(27px,3.3vw,48px)/1.05 var(--serif);font-variation-settings:"SOFT" 100;letter-spacing:-.025em;transition:color .3s}.vit li span{display:block;margin-top:4px}.vit li button[aria-pressed=true] b,.vit li button:hover b{color:var(--bord)}.vit .th{display:none}
+.shots{position:relative;border-radius:18px;overflow:hidden;min-height:420px;background:var(--bord)}.shots>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .4s var(--ease)}.shots>.on{opacity:1}.shots .ty svg{width:78%;height:auto}.shots .ty{display:grid;place-items:center;text-align:center;color:var(--gold);font:800 clamp(44px,5.6vw,84px)/.95 var(--serif);font-variation-settings:"SOFT" 100;background:var(--bord)}
+/* a casa */
+.casa .g{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,6vw,96px);align-items:center}.casa figure{border-radius:18px;overflow:hidden;aspect-ratio:4/5}.casa img{width:100%;height:100%;object-fit:cover}.casa h2{color:var(--bord)}.casa p{font-size:21px;color:var(--body);margin-top:22px;max-width:42ch}
+/* visitar */
+.visit{background:var(--deep);color:#fff}.vg{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(32px,5vw,80px);margin-top:36px}.hours{--rule:rgba(255,255,255,.28);font-size:20px}.hours .now{display:flex;align-items:center;gap:10px;font-weight:700;padding-bottom:14px;border-bottom:2px solid #fff}.addr{margin-top:32px}.addr b{display:block;font:800 clamp(26px,2.6vw,38px)/1.1 var(--serif);letter-spacing:-.02em}.addr span{display:block;margin-top:6px;color:#F0DADC}.map{border-radius:18px;aspect-ratio:auto;min-height:400px;background:#6B1822}
+footer{background:#1E0A0C;color:#D9D4CC;padding-top:64px;overflow:hidden}
+@media (max-width:900px){.hero .t,.vit .g,.casa .g,.vg{grid-template-columns:1fr}.shots{display:none}.vit .th{display:block;width:92px;height:92px;border-radius:14px;overflow:hidden}.vit .th svg,.vit .th img{width:100%;height:100%;object-fit:cover}.map{min-height:280px}}
+@media (max-width:760px){.hero{grid-template-columns:1fr;min-height:0}.hero .t{padding:26px var(--g) 30px}.hero h1{font-size:17.4vw}.hero .actions{display:none}.hero p{font-size:18px;margin-top:8px}.hero figure{aspect-ratio:1/.98}}
 
-/* ===== v3: white + bordeaux + marigold, 70s soft Fraunces + Instrument Sans ===== */
-:root{--primary:#7A0F1C;--primary-active:#5A0A14;--canvas:#ffffff;--surface:#ffffff;--gold:#E8A317;--gold-pale:#E8A317;--gold-soft:#FFC94A;--espresso:#5A0A14;--clay:#7A0F1C;--ink:#1E0A0C;--stone:#3F2427;--ash:#7D6466;--hairline:#EFE3E4;--band:#1E0A0C}
-body{background:#fff}
-h1,.h2,.item h3,.chapter h3,.card .time,.addr b,.brand b,.word,.stats dd,.manifesto p.big,.seal .core{font-variation-settings:"opsz" 144,"SOFT" 100}
-.hero{background:var(--primary);color:#fff;border-radius:0 0 48px 48px}
-.hero h1{font-weight:800;letter-spacing:-.03em;color:#fff;font-size:clamp(56px,7.6vw,120px)}.hero h1 .it{color:var(--gold);font-weight:300}
-.hero .lead{color:#F3D9DC}.hero .eyebrow{color:#F3D9DC}.stats{border-top-color:rgba(255,255,255,.18)}.stats dt{color:#E7B9BE}.stats dd{color:#fff;font-weight:600}
-.hero .btn-primary{background:var(--gold);color:var(--ink)}.hero .btn-primary:hover{background:var(--gold-soft)}.hero .link{color:#fff}
-.seal{background:var(--gold)}.seal text{fill:var(--ink)}.seal .core{color:var(--primary);font-weight:800}.seal .core small{color:var(--ink)}
-.announce{background:var(--ink);color:#F3D9DC;border-bottom:0}.dot.open{background:#5DD27A}.dot.open::after{border-color:#5DD27A}
-.nav{background:rgba(122,15,28,.97)}.nav.scrolled{border-bottom-color:transparent}.brand b{color:#fff;font-weight:800;font-style:normal}.brand span{color:#E7B9BE}.menu{color:#F3D9DC}.nav .btn-primary{background:var(--gold);color:var(--ink)}
-.manifesto{border-top:0}.manifesto p.big{font-weight:600;letter-spacing:-.02em}.manifesto .gold{color:var(--primary);font-style:normal;background:linear-gradient(transparent 62%,#FFD36B 62%)}
-.h2{font-weight:800;letter-spacing:-.03em}.h2 .it{color:var(--primary);font-weight:300}
-.vitrine{background:var(--gold);border-radius:48px 48px 0 0}.vitrine .eyebrow{color:var(--ink)}.item .num{background:var(--ink);color:var(--gold)}.item p{color:#5A3A0A}.item h3{font-weight:700}
-.item .ph.typo{background:var(--primary)}.typo .t{color:var(--gold);font-weight:800;font-style:normal}.typo .s{color:#F3D9DC}
-.circ{border-color:var(--ink);color:var(--ink)}.circ:hover{background:var(--ink);color:var(--gold)}.progress div{background:rgba(30,10,12,.2)}
-.history{background:#fff}.chapter .k{color:var(--primary)}.chapter h3{font-weight:700}
-.card{border:0;background:#fff;box-shadow:0 0 0 1.5px var(--hairline)}.card .time{color:var(--primary);font-weight:800}
-.visit{background:var(--primary)}.visit .h2 .it{color:var(--gold)}.visit .eyebrow{color:#F3D9DC}.hours{background:#fff}.hours tr.today td{color:var(--primary)}.tram{color:#F3D9DC}
-footer{background:var(--ink)}.word{-webkit-text-stroke:1.5px rgba(232,163,23,.45);font-weight:800;font-style:normal}
-.callbar .c1{background:var(--gold);color:var(--ink)}
-
-/* ===== perf (60fps): no live backdrop blur on sticky/fixed bars (it repaints every scroll frame); moving layers promoted ===== */
-.nav,.callbar,.caption{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
-.nav{will-change:transform}
-.seal svg{animation:none!important}
+/* ===== perf (60fps): no live backdrop blur on sticky/fixed bars; only transform/opacity animate ===== */
+.nav,.callbar{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}.nav{will-change:transform}
 </style>
 </head>
 <body>
-
-<div class="announce">
-  <div class="wrap">
-    <span class="status" id="status"><span class="dot" id="dot"></span><span id="statusText">Fabrico próprio desde 1976</span></span>
-    <span class="addr-short">Rua Tomás da Anunciação, 72 · Campo de Ourique</span>
-  </div>
-</div>
-
-<header class="nav" id="nav">
-  <div class="wrap">
-    <a href="#top" class="brand" aria-label="Pastelaria Lomar — início"><b>Lomar</b><span>Pastelaria · desde 1976</span></a>
-    <nav class="menu" aria-label="Secções">
-      <a href="#vitrine">Vitrine</a>
-      <a href="#historia">História</a>
-      <a href="#dia">O dia</a>
-      <a href="#visitar">Horário &amp; morada</a>
-    </nav>
-    <a class="btn btn-primary" href="tel:+351213858417">Ligar <span class="arr">→</span></a>
-  </div>
-</header>
-
-<main id="top">
-  <!-- HERO -->
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <div class="eyebrow rule h-fade">Nº 72 — Campo de Ourique, Lisboa</div>
-        <h1 aria-label="Pastelaria Lomar, desde 1976.">
-          <span class="ln"><span>Pastelaria Lomar</span></span>
-          <span class="ln"><span class="it">desde 1976</span></span>
-        </h1>
-        <p class="lead h-fade">A pastelaria de bairro de Campo de Ourique, onde os bolos e os cremes continuam a ser feitos na casa, da mesma forma de sempre.</p>
-        <div class="hero-cta h-fade">
-          <a class="btn btn-primary" href="#visitar">Como chegar <span class="arr">→</span></a>
-          <a class="link" href="#vitrine">Ver a vitrine</a>
-        </div>
-        <dl class="stats h-fade">
-          <div><dt>Desde</dt><dd>1976</dd></div>
-          <div><dt>Fabrico</dt><dd class="it">próprio</dd></div>
-          <div><dt>Bairro</dt><dd>Campo de Ourique</dd></div>
-        </dl>
-      </div>
-      <div class="hero-media">
-        <div class="hero-frame" id="heroFrame">
-          <img width="1300" height="1950" id="heroImg" src="https://images.unsplash.com/photo-1752007085380-a32cb3c9fb17?auto=format&fit=crop&w=1300&q=80" alt="Pastéis de nata acabados de sair do forno, com a superfície caramelizada" fetchpriority="high">
-        </div>
-        <div class="seal" id="seal" aria-hidden="true">
-          <svg viewBox="0 0 150 150"><defs><path id="circ" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text><textPath href="#circ">Fabrico próprio · Desde 1976 · Fabrico próprio · Desde 1976 ·</textPath></text></svg>
-          <div class="core">Lomar<small>1976</small></div>
-        </div>
-        <span class="caption">Pastéis de nata · todos os dias</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- MANIFESTO -->
-  <section class="manifesto">
-    <div class="wrap">
-      <div class="eyebrow rule">A casa</div>
-      <p class="big" id="manifesto">Há quase cinquenta anos que faz parte do dia a dia do bairro. Os bolos e os cremes — <span class="gold">o creme de pasteleiro, o doce de ovo</span> — continuam a ser feitos da mesma forma, e por nós.</p>
-    </div>
-  </section>
-
-  <!-- VITRINE -->
-  <section class="vitrine" id="vitrine">
-    <div class="wrap vhead">
-      <div>
-        <div class="eyebrow rule reveal">Da nossa vitrine</div>
-        <h2 class="h2 reveal" style="margin-top:18px">Vitrine</h2>
-      </div>
-      <div class="arrows reveal">
-        <button class="circ" id="prev" aria-label="Anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
-        <button class="circ" id="next" aria-label="Seguinte"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-      </div>
-    </div>
-    <div class="rail" id="rail" tabindex="0" aria-label="Produtos da vitrine">
-      <article class="item">
-        <div class="ph"><img width="760" height="570" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1618250713296-ee011768e525?auto=format&fit=crop&w=760&q=80" alt="Um pastel de nata num prato branco"><span class="num">01</span></div>
-        <h3>Pastéis de nata</h3><p>Saem do forno todos os dias.</p>
-      </article>
-      <article class="item">
-        <div class="ph"><img width="760" height="498" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1587122569949-ae6e755c6bdc?auto=format&fit=crop&w=760&q=80" alt="Fatia de mil-folhas com camadas de massa folhada e creme"><span class="num">02</span></div>
-        <h3>Mil-folhas</h3><p>Um clássico da vitrine.</p>
-      </article>
-      <article class="item">
-        <div class="ph typo"><span class="num" style="position:static;align-self:flex-start">03</span><span class="t">Línguas<br>de veado</span><span class="s">Um clássico da pastelaria portuguesa.</span></div>
-        <h3>Línguas de veado</h3><p>Da vitrine, como sempre.</p>
-      </article>
-      <article class="item">
-        <div class="ph"><img width="760" height="509" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1609889132680-4e2ea2befbef?auto=format&fit=crop&w=760&q=80" alt="Pães de leite dourados num cesto"><span class="num">04</span></div>
-        <h3>Pães de leite</h3><p>Macios, para o lanche.</p>
-      </article>
-      <article class="item">
-        <div class="ph"><img width="760" height="507" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=760&q=80" alt="Croissants dourados sobre papel"><span class="num">05</span></div>
-        <h3>Croissants</h3><p>Simples ou recheados.</p>
-      </article>
-      <article class="item">
-        <div class="ph"><img width="760" height="1140" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1534432182912-63863115e106?auto=format&fit=crop&w=760&q=80" alt="Bolos e pastéis numa vitrine de pastelaria"><span class="num">06</span></div>
-        <h3>Bolos com cremes da casa</h3><p>Creme de pasteleiro e doce de ovo feitos por nós.</p>
-      </article>
-    </div>
-    <div class="progress" aria-hidden="true"><div><i id="bar"></i></div></div>
-  </section>
-
-  <!-- HISTÓRIA -->
-  <section class="history" id="historia">
-    <div class="wrap hist-grid">
-      <div class="hist-media" id="histMedia" aria-hidden="true">
-        <img width="1000" height="1500" class="on" src="https://images.unsplash.com/photo-1705782713700-831d23a590e1?auto=format&fit=crop&w=1000&q=80" alt="">
-        <img width="1000" height="667" src="https://images.unsplash.com/photo-1620830958756-46335282c574?auto=format&fit=crop&w=1000&q=80" alt="">
-        <img width="1000" height="665" src="https://images.unsplash.com/photo-1585208798174-6cedd86e019a?auto=format&fit=crop&w=1000&q=80" alt="">
-        <span class="yr" id="yr">1976</span>
-      </div>
-      <div class="chapters">
-        <div class="intro">
-          <div class="eyebrow rule reveal">A nossa história</div>
-          <h2 class="h2 reveal">Desde 1976</h2>
-        </div>
-        <article class="chapter on" data-i="0" data-yr="1976">
-          <div class="m-img"><img width="900" height="1350" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1705782713700-831d23a590e1?auto=format&fit=crop&w=900&q=75" alt="Pasteleiro atrás de um balcão de vidro com pastéis de nata"></div>
-          <span class="k">1976</span>
-          <h3>Abre portas em Campo de Ourique.</h3>
-          <p>A Lomar abriu em 1976 e, desde então, é a pastelaria de bairro de Campo de Ourique.</p>
-        </article>
-        <article class="chapter" data-i="1" data-yr="Na casa">
-          <div class="m-img"><img width="900" height="600" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1620830958756-46335282c574?auto=format&fit=crop&w=900&q=75" alt="Pão e bolos numa vitrine de vidro"></div>
-          <span class="k">Fabrico próprio</span>
-          <h3>Os cremes continuam a ser feitos por nós.</h3>
-          <p>O creme de pasteleiro e o doce de ovo são feitos na casa — da mesma forma de sempre.</p>
-        </article>
-        <article class="chapter" data-i="2" data-yr="Hoje">
-          <div class="m-img"><img width="900" height="598" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1585208798174-6cedd86e019a?auto=format&fit=crop&w=900&q=75" alt="Elétrico amarelo numa rua histórica de Lisboa"></div>
-          <span class="k">Hoje</span>
-          <h3>Parte do dia a dia do bairro.</h3>
-          <p>Há quase 50 anos, do café da manhã ao lanche, a Lomar faz parte da rotina de Campo de Ourique.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- O DIA -->
-  <section class="day" id="dia">
-    <div class="wrap">
-      <div class="day-head">
-        <div>
-          <div class="eyebrow rule reveal">Na Lomar</div>
-          <h2 class="h2 reveal" style="margin-top:18px">Na Lomar</h2>
-        </div>
-        <p class="lead reveal">Pequeno-almoço, fabrico próprio e para levar, em Campo de Ourique.</p>
-      </div>
-      <div class="cards">
-        <article class="card reveal">
-          <div class="ph"><img width="800" height="1200" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1515823662972-da6a2e4d3002?auto=format&fit=crop&w=800&q=75" alt="Café com croissants e pastéis numa mesa"></div>
-          <div class="bd"><div class="time">07:30</div><h3>Pequeno-almoço</h3><p>Um café e um bolo acabado de fazer para começar o dia.</p></div>
-        </article>
-        <article class="card reveal">
-          <div class="ph"><img width="800" height="533" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1787191346424-175f90780325?auto=format&fit=crop&w=800&q=75" alt="Tabuleiro de pastéis de nata com a superfície caramelizada"></div>
-          <div class="bd"><div class="time it">na casa</div><h3>Fabrico próprio</h3><p>Bolos e cremes feitos na casa, com as receitas de sempre.</p></div>
-        </article>
-        <article class="card reveal">
-          <div class="ph"><img width="800" height="1200" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1767345260351-a4c04f0162cb?auto=format&fit=crop&w=800&q=75" alt="Três pastéis de nata num prato decorado"></div>
-          <div class="bd"><div class="time it">para levar</div><h3>Para levar</h3><p>Leve os seus clássicos para casa ou para o escritório.</p></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- VISITAR -->
-  <section class="visit" id="visitar">
-    <div class="wrap">
-      <div class="eyebrow rule reveal">Horário &amp; morada</div>
-      <h2 class="h2 reveal" style="margin-top:18px">Horário <span class="it">&amp; morada</span></h2>
-      <div class="visit-grid">
-        <div class="hours reveal">
-          <div class="now"><span class="dot" id="dot2"></span><span id="nowText">Horário</span></div>
-          <table id="hours">
-            <tr data-d="1,2,3,4,5"><td>Segunda a sexta</td><td>07:30 – 19:30</td></tr>
-            <tr data-d="6"><td>Sábado</td><td>07:30 – 15:00</td></tr>
-            <tr data-d="0"><td>Domingo</td><td>Encerrado</td></tr>
-          </table>
-          <div class="addr"><b>Rua Tomás da Anunciação, 72</b><span>1350-092 Lisboa · Campo de Ourique</span></div>
-          <div class="btns">
-            <a class="btn btn-primary" href="tel:+351213858417">Ligar 21 385 8417</a>
-            <a class="btn btn-outline" href="https://www.google.com/maps/dir/?api=1&destination=Pastelaria%20Lomar%2C%20Rua%20Tom%C3%A1s%20da%20Anuncia%C3%A7%C3%A3o%2072%2C%20Lisboa" target="_blank" rel="noopener">Direções <span class="arr">↗</span></a>
-          </div>
-        </div>
-        <div class="reveal">
-          <div class="map"><iframe title="Mapa — Pastelaria Lomar, Rua Tomás da Anunciação 72, Lisboa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Pastelaria%20Lomar%2C%20Rua%20Tom%C3%A1s%20da%20Anuncia%C3%A7%C3%A3o%2072%2C%20Lisboa&output=embed"></iframe></div>
-          <div class="tram"><img width="200" height="133" decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1599069158346-684fee0e414a?auto=format&fit=crop&w=200&q=70" alt="Elétrico amarelo de Lisboa"><span>Campo de Ourique — fim da linha do elétrico 28.</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="foot">
-      <div><h4>Pastelaria Lomar</h4><p>Fabrico próprio desde 1976.<br>Rua Tomás da Anunciação, 72<br>1350-092 Lisboa</p></div>
-      <div><h4>Visitar</h4><a href="#visitar">Horário</a><a href="#visitar">Como chegar</a><a href="tel:+351213858417">21 385 8417</a></div>
-      <div><h4>A casa</h4><a href="#vitrine">Vitrine</a><a href="#historia">História</a><a href="#dia">O dia</a></div>
-      <div><h4>Siga-nos</h4><a href="https://www.instagram.com/pastelaria.lomar/" target="_blank" rel="noopener">Instagram ↗</a></div>
-    </div>
-    <div class="word" aria-hidden="true">Lomar</div>
-    <div class="legal"><span>© 2026 Pastelaria Lomar · Campo de Ourique, Lisboa</span><span>Protótipo — fotografias ilustrativas e horário a confirmar</span></div>
-  </div>
-</footer>
-
-<div class="callbar"><a class="c1" href="tel:+351213858417">Ligar</a><a class="c2" href="#visitar">Horário &amp; morada</a></div>
-
+<a class="skip" href="#main">Saltar para o conteúdo</a>
+<header class="nav" data-nav><div class="wrap"><a href="#top" class="brand">Lomar</a><nav class="menu" aria-label="Secções"><a href="#vitrine">Vitrine</a><a href="#historia">A casa</a><a href="#visitar">Horário e morada</a></nav><span class="status"><span class="dot" data-status-dot></span><span data-status>Campo de Ourique</span></span></div></header>
+<main id="main"><div id="top"></div>
+<section class="hero"><div class="t"><h1 data-intro-lines aria-label="Pastelaria Lomar, desde 1976"><span class="ln"><span>Pastelaria</span></span><span class="ln"><span>Lomar</span></span><span class="yr" data-yr>desde 1976</span></h1><p data-intro>A pastelaria de bairro de Campo de Ourique, com fabrico próprio.</p><div class="actions" data-intro><a class="btn b-g" href="#visitar">Horário e morada</a><a class="btn b-l" href="tel:+351213858417">Ligar 21 385 8417</a></div></div>
+<figure><img width="1300" height="1500" src="https://images.unsplash.com/photo-1752007085380-a32cb3c9fb17?auto=format&fit=crop&w=1300&h=1500&q=82" alt="Pastéis de nata acabados de sair do forno, com a superfície caramelizada" fetchpriority="high" data-photo></figure></section>
+<section class="vit sec" id="vitrine"><div class="wrap"><h2>Na vitrine</h2><div class="g"><ul><li><button aria-pressed="true"><span style="margin:0"><b>Pastéis de nata</b><span>Saem do forno todos os dias.</span></span><i class=th><img width="200" height="200" src="https://images.unsplash.com/photo-1618250713296-ee011768e525?auto=format&fit=crop&w=200&h=200&q=78" alt="" loading="lazy" decoding="async"></i></button></li><li><button aria-pressed="false"><span style="margin:0"><b>Mil-folhas</b><span>Massa folhada e creme.</span></span><i class=th><img width="200" height="200" src="https://images.unsplash.com/photo-1587122569949-ae6e755c6bdc?auto=format&fit=crop&w=200&h=200&q=78" alt="" loading="lazy" decoding="async"></i></button></li><li><button aria-pressed="false"><span style="margin:0"><b>Línguas de veado</b><span>Um clássico da pastelaria portuguesa.</span></span><i class=th><svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="#7A0F1C"/><g stroke="#B9722A" stroke-width="5" fill="#F3C873"><rect x="34" y="28" width="36" height="144" rx="18" transform="rotate(-14 52 100)"/><rect x="82" y="28" width="36" height="144" rx="18"/><rect x="130" y="28" width="36" height="144" rx="18" transform="rotate(14 148 100)"/></g></svg></i></button></li><li><button aria-pressed="false"><span style="margin:0"><b>Pães de leite</b><span>Macios, para o lanche.</span></span><i class=th><img width="200" height="200" src="https://images.unsplash.com/photo-1609889132680-4e2ea2befbef?auto=format&fit=crop&w=200&h=200&q=78" alt="" loading="lazy" decoding="async"></i></button></li><li><button aria-pressed="false"><span style="margin:0"><b>Croissants</b><span>Simples ou recheados.</span></span><i class=th><img width="200" height="200" src="https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=200&h=200&q=78" alt="" loading="lazy" decoding="async"></i></button></li><li><button aria-pressed="false"><span style="margin:0"><b>Bolos com cremes da casa</b><span>Creme de pasteleiro e doce de ovo.</span></span><i class=th><img width="200" height="200" src="https://images.unsplash.com/photo-1534432182912-63863115e106?auto=format&fit=crop&w=200&h=200&q=78" alt="" loading="lazy" decoding="async"></i></button></li></ul>
+<div class="shots"><img width="1000" height="1200" src="https://images.unsplash.com/photo-1618250713296-ee011768e525?auto=format&fit=crop&w=1000&h=1200&q=78" alt="Pastel de nata num prato branco" loading="lazy" decoding="async" class="on"><img width="1000" height="1200" src="https://images.unsplash.com/photo-1587122569949-ae6e755c6bdc?auto=format&fit=crop&w=1000&h=1200&q=78" alt="Fatia de mil-folhas" loading="lazy" decoding="async"><div class="ty"><svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="#7A0F1C"/><g stroke="#B9722A" stroke-width="5" fill="#F3C873"><rect x="34" y="28" width="36" height="144" rx="18" transform="rotate(-14 52 100)"/><rect x="82" y="28" width="36" height="144" rx="18"/><rect x="130" y="28" width="36" height="144" rx="18" transform="rotate(14 148 100)"/></g></svg></div><img width="1000" height="1200" src="https://images.unsplash.com/photo-1609889132680-4e2ea2befbef?auto=format&fit=crop&w=1000&h=1200&q=78" alt="Pães de leite dourados num cesto" loading="lazy" decoding="async"><img width="1000" height="1200" src="https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=1000&h=1200&q=78" alt="Croissants dourados" loading="lazy" decoding="async"><img width="1000" height="1200" src="https://images.unsplash.com/photo-1534432182912-63863115e106?auto=format&fit=crop&w=1000&h=1200&q=78" alt="Bolos numa vitrine de pastelaria" loading="lazy" decoding="async"></div></div></div></section>
+<section class="casa sec" id="historia"><div class="wrap g"><figure class="reveal"><img width="1000" height="1250" src="https://images.unsplash.com/photo-1705782713700-831d23a590e1?auto=format&fit=crop&w=1000&h=1250&q=78" alt="Pasteleiro atrás de um balcão de vidro com pastéis de nata" loading="lazy" decoding="async"></figure><div><h2>Há 50 anos em Campo de Ourique</h2><p>O creme de pasteleiro e o doce de ovo continuam a ser feitos na casa, da mesma forma de sempre.</p><p>Do pequeno-almoço ao lanche, à mesa ou para levar.</p></div></div></section>
+<section class="visit sec" id="visitar"><div class="wrap"><h2>Horário e morada</h2><div class="vg"><div><div class="hours"><div class="now"><span class="dot" data-status-dot></span><span data-status>Horário</span></div><table><tr data-days="1,2,3,4,5"><td>Segunda a sexta</td><td>07:30 – 19:30</td></tr>
+<tr data-days="6"><td>Sábado</td><td>07:30 – 15:00</td></tr>
+<tr data-days="0"><td>Domingo</td><td>Encerrado</td></tr></table></div>
+<div class="addr"><b>Rua Tomás da Anunciação, 72</b><span>1350-092 Lisboa, no fim da linha do elétrico 28</span></div><div class="actions"><a class="btn b-g" href="tel:+351213858417">Ligar 21 385 8417</a><a class="btn b-l" href="https://www.google.com/maps/dir/?api=1&amp;destination=Pastelaria%20Lomar%2C%20Rua%20Tom%C3%A1s%20da%20Anuncia%C3%A7%C3%A3o%2072%2C%20Lisboa" target="_blank" rel="noopener">Como chegar <i class=ar></i></a><a class="btn b-l" href="https://www.instagram.com/pastelaria.lomar/" target="_blank" rel="noopener">Instagram <i class=ar></i></a></div></div><div class="map"><iframe title="Mapa: Pastelaria Lomar" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Pastelaria%20Lomar%2C%20Rua%20Tom%C3%A1s%20da%20Anuncia%C3%A7%C3%A3o%2072%2C%20Lisboa&amp;output=embed"></iframe></div></div></div></section>
+</main><footer><div class="wrap" style="display:block"><div class="word" aria-hidden="true" data-word>Lomar</div></div><div class="wrap"><span>© 2026 Pastelaria Lomar · Campo de Ourique, Lisboa</span><span>Protótipo: fotografias ilustrativas</span></div></footer>
+<div class="callbar"><a class="c1" href="tel:+351213858417">Ligar</a><a href="#visitar">Horário</a></div>
+<script type="application/json" id="hours">{"0": null, "1": ["07:30", "19:30"], "2": ["07:30", "19:30"], "3": ["07:30", "19:30"], "4": ["07:30", "19:30"], "5": ["07:30", "19:30"], "6": ["07:30", "15:00"]}</script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="motion.js?v=7"></script>
 <script>
-(() => {
-  // ?motion forces animations on (for previewing on machines with reduced motion turned on)
-  const force = /[?&]motion\b/.test(location.search);
-  const reduce = !force && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (force) document.documentElement.classList.add('force-motion');
-
-  /* ---------- Live open/closed status (Lisbon time) ---------- */
-  const HOURS = {1:[450,1170],2:[450,1170],3:[450,1170],4:[450,1170],5:[450,1170],6:[450,900],0:null};
-  const fmt = m => String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
-  const DAYN = ['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
-  function lisbonNow(){
-    const p = new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Lisbon',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
-    const g = t => p.find(x=>x.type===t).value;
-    const d = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g('weekday'));
-    return {d, m: (+g('hour')%24)*60 + +g('minute')};
-  }
-  function status(){
-    const {d,m} = lisbonNow(); const h = HOURS[d];
-    if (h && m>=h[0] && m<h[1]) return {open:true, text:`Aberto agora · fecha às ${fmt(h[1])}`};
-    for (let i=0;i<8;i++){ const dd=(d+i)%7, hh=HOURS[dd]; if(!hh) continue;
-      if (i===0 && m<hh[0]) return {open:false, text:`Fechado · abre hoje às ${fmt(hh[0])}`};
-      if (i>0) return {open:false, text:`Fechado · abre ${i===1?'amanhã':DAYN[dd]} às ${fmt(hh[0])}`}; }
-    return {open:false,text:'Fechado'};
-  }
-  function paint(){
-    const s = status(), d = lisbonNow().d;
-    ['dot','dot2'].forEach(id=>document.getElementById(id).classList.toggle('open',s.open));
-    document.getElementById('statusText').textContent = s.text;
-    document.getElementById('nowText').textContent = s.text;
-    document.querySelectorAll('#hours tr').forEach(tr=>tr.classList.toggle('today', tr.dataset.d.split(',').includes(String(d))));
-  }
-  paint(); setInterval(paint, 60000);
-
-  /* ---------- Nav: hairline + hide on scroll down ---------- */
-  // read scroll once per frame and touch the DOM only when a state changes (60fps)
-  const nav = document.getElementById('nav'); let lastY = scrollY, ticking = false, sc = null, hd = false;
-  const navUpd = () => {
-    ticking = false; const y = scrollY, s = y > 10;
-    if (s !== sc) { sc = s; nav.classList.toggle('scrolled', s); }
-    let h = hd; if (y > 600 && y > lastY + 4) h = true; if (y < lastY - 4) h = false;
-    if (h !== hd) { hd = h; nav.classList.toggle('hide', h); }
-    lastY = y;
-  };
-  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(navUpd); } }, {passive:true});
-
-  /* ---------- Vitrine rail: arrows, drag, progress ---------- */
-  const rail = document.getElementById('rail'), bar = document.getElementById('bar');
-  const prev = document.getElementById('prev'), next = document.getElementById('next');
-  const step = () => rail.querySelector('.item').getBoundingClientRect().width + 24;
-  prev.onclick = () => rail.scrollBy({left:-step(), behavior: reduce?'auto':'smooth'});
-  next.onclick = () => rail.scrollBy({left: step(), behavior: reduce?'auto':'smooth'});
-  // width only changes on resize; scrolling the rail moves the bar with a transform alone
-  let w = 1, max = 0, railTick = false;
-  const measure = () => { max = rail.scrollWidth - rail.clientWidth; w = Math.max(.12, rail.clientWidth/rail.scrollWidth); bar.style.width = (w*100)+'%'; upd(); };
-  const upd = () => {
-    railTick = false; const p = max>0 ? rail.scrollLeft/max : 0;
-    bar.style.transform = `translate3d(${p*(1/w-1)*100}%,0,0)`;
-    prev.disabled = rail.scrollLeft < 4; next.disabled = rail.scrollLeft > max-4;
-  };
-  rail.addEventListener('scroll', () => { if (!railTick) { railTick = true; requestAnimationFrame(upd); } }, {passive:true});
-  addEventListener('resize', measure); measure();
-  let down=false, sx=0, sl=0, moved=false;
-  rail.addEventListener('pointerdown', e => { if(e.pointerType!=='mouse') return; down=true; moved=false; sx=e.clientX; sl=rail.scrollLeft; });
-  addEventListener('pointermove', e => { if(!down) return; const dx=e.clientX-sx; if(Math.abs(dx)>4){moved=true; rail.classList.add('drag');} rail.scrollLeft = sl-dx; });
-  addEventListener('pointerup', () => { if(!down) return; down=false; rail.classList.remove('drag'); });
-
-  /* ---------- History: active chapter swaps the sticky image ---------- */
-  const imgs = [...document.querySelectorAll('#histMedia img')], yr = document.getElementById('yr');
-  const chapters = [...document.querySelectorAll('.chapter')];
-  const cio = new IntersectionObserver(es => es.forEach(e => {
-    if (!e.isIntersecting) return;
-    const i = +e.target.dataset.i;
-    chapters.forEach(c => c.classList.toggle('on', c===e.target));
-    imgs.forEach((im,k) => im.classList.toggle('on', k===i));
-    yr.textContent = e.target.dataset.yr;
-  }), {rootMargin:'-45% 0px -45% 0px'});
-  chapters.forEach(c => cio.observe(c));
-
-  /* ---------- Manifesto: split into words ---------- */
-  const man = document.getElementById('manifesto');
-  const wrapWords = node => [...node.childNodes].forEach(n => {
-    if (n.nodeType===3) { const f=document.createDocumentFragment();
-      n.textContent.split(/(\s+)/).forEach(t => { if(!t) return; if(/^\s+$/.test(t)) f.append(t); else { const s=document.createElement('span'); s.className='w'; s.textContent=t; f.append(s);} });
-      n.replaceWith(f); }
-    else if (n.nodeType===1) wrapWords(n);
-  });
-  wrapWords(man);
-  const words = [...man.querySelectorAll('.w')];
-
-  /* ---------- GSAP choreography (progressive enhancement) ---------- */
-  if (reduce || !window.gsap || !window.ScrollTrigger) return;
-  document.documentElement.classList.add('js');
-  gsap.registerPlugin(ScrollTrigger);
-  gsap.ticker.lagSmoothing(0);
-  gsap.config({force3D:true}); ScrollTrigger.config({ignoreMobileResize:true});
-  const E = 'power3.out';
-
-  // Load sequence
-  const tl = gsap.timeline({defaults:{ease:E}});
-  tl.from('.hero h1 .ln>span', {yPercent:110, duration:1.05, stagger:.1}, .15)
-    .fromTo('#heroFrame', {clipPath:'inset(100% 0% 0% 0% round 40px)'}, {clipPath:'inset(0% 0% 0% 0% round 40px)', duration:1.5, ease:'power4.inOut', clearProps:'clipPath'}, 0)
-    .from('#heroImg', {scale:1.18, duration:1.9}, 0)
-    .from('.h-fade', {y:22, opacity:0, duration:.9, stagger:.09}, .45)
-    .from('#seal', {scale:.85, opacity:0, duration:1.2}, .9)
-    .from('.caption', {y:12, opacity:0, duration:.7}, 1.2);
-  setTimeout(() => tl.progress(1), 2600);
-  document.addEventListener('visibilitychange', () => { if (!document.hidden && tl.progress() < 1) tl.progress(1); });
-
-  addEventListener('load', () => ScrollTrigger.refresh());
-  // Gentle parallax on the hero photo
-  document.getElementById('heroImg').style.willChange = 'transform';
-  gsap.to('#heroImg', {yPercent:7, ease:'none', scrollTrigger:{trigger:'.hero', start:'top top', end:'bottom top', scrub:.4}});
-
-  // Manifesto: words light up with scroll
-  ScrollTrigger.create({trigger:man, start:'top 80%', end:'bottom 45%', scrub:true,
-    onUpdate: (() => { let lit = 0; return s => { const n = Math.round(s.progress*words.length); if (n === lit) return;
-      for (let i = Math.min(n,lit); i < Math.max(n,lit); i++) words[i].classList.toggle('on', i<n); lit = n; }; })()});
-
-  // Generic reveals
-  gsap.utils.toArray('.reveal').forEach(el => gsap.from(el, {y:28, opacity:0, duration:1, ease:E, clearProps:'transform', scrollTrigger:{trigger:el, start:'top 88%', once:true}}));
-
-  // Vitrine items cascade in
-  gsap.from('.item', {x:60, opacity:0, duration:1.1, stagger:.09, ease:E, scrollTrigger:{trigger:'#rail', start:'top 85%', once:true}});
-
-  // Visit band rises like a sheet of paper
-  gsap.from('.visit', {yPercent:4, duration:1.2, ease:E, scrollTrigger:{trigger:'.visit', start:'top 95%', once:true}});
-
-  // Footer wordmark drifts
-  gsap.fromTo('.word', {xPercent:-4}, {xPercent:2, ease:'none', scrollTrigger:{trigger:'footer', start:'top bottom', end:'bottom bottom', scrub:.4}});
+(() => { const b = [...document.querySelectorAll('.vit li button')], s = [...document.querySelector('.shots').children], pick = n => { b.forEach((x, i) => x.setAttribute('aria-pressed', i === n)); s.forEach((x, i) => x.classList.toggle('on', i === n)); };
+  b.forEach((x, i) => { x.addEventListener('click', () => pick(i)); x.addEventListener('pointerenter', () => pick(i)); });
+  if (!window.MOTION) return;
+  // Signature: "desde 1976" is written once, left to right
+  gsap.fromTo('[data-yr]', { clipPath: 'inset(-10% 100% -10% -5%)' }, { clipPath: 'inset(-10% -5% -10% -5%)', duration: 1.2, delay: .55, ease: 'power2.inOut', clearProps: 'clipPath' });
+  // Footer wordmark slides with the scroll, exactly as in the previous version
+  gsap.fromTo('[data-word]', { xPercent: -4 }, { xPercent: 2, ease: 'none', scrollTrigger: { trigger: 'footer', start: 'top bottom', end: 'bottom bottom', scrub: .4 } });
+  gsap.fromTo('[data-photo]', { scale: 1.05 }, { scale: 1, duration: 2, ease: 'power2.out' });
 })();
 </script>
 </body>
